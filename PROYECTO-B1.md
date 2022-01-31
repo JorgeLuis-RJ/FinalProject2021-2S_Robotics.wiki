@@ -1,8 +1,9 @@
-# Proyecto final de Robótica 2021-2
-Fundamento de robótica industrial
+# Proyecto B1
+## Poyecto de Robótica 2021-2
+
 Facultad de ingeniería
 Departamento de mecánica y mecatrónica
 Sede Bogotá
-2021 - 1
+2021 - 2
 
 Welcome to the FinalProject2021-2S_Robotics wiki!
